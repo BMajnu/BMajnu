@@ -16,12 +16,12 @@
 
 ## 🚀 Flagship Projects & Apps
 
-### 1. ⚡ FreeCoder MCP (`v2.2.0` + Bridge Extension `v3.0.0`) *(formerly Unified Terminal Commander)*
+### 1. ⚡ FreeCoder MCP (`v2.3.0` + Bridge Extension `v3.0.0`) *(formerly Unified Terminal Commander)*
 **Free Zero-Credit AI Coding & Motion-Graphics MCP Host for Windows** — Connect **Google Gemini**, **Claude**, **ChatGPT**, **DeepSeek**, **Qwen**, and **Kimi** directly to your local Windows workstation (`C:\`, `D:\`, `G:\`), stateful PowerShell, file editing, Git inspection, Desktop UI automation, and ultra-fast live Chrome/Brave browser control (`browser_control`) with zero per-token proxy fees.
 - 🌐 **FreeCoder MCP Website (EN / বাংলা):** [bmajnu.github.io/FreeCoder-MCP/](https://bmajnu.github.io/FreeCoder-MCP/)
 - 📦 **FreeCoder MCP Repo:** [BMajnu/FreeCoder-MCP](https://github.com/BMajnu/FreeCoder-MCP)
 - 📦 **Releases & Installer Mirror:** [BMajnu/UnifiedTerminalCommander-Releases](https://github.com/BMajnu/UnifiedTerminalCommander-Releases) • [bmajnu.github.io/UnifiedTerminalCommander-Releases/](https://bmajnu.github.io/UnifiedTerminalCommander-Releases/)
-- ⬇️ **Windows Installer (`v2.2.0`):** [UnifiedTerminalCommander-Setup-2.2.0.exe](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe)
+- ⬇️ **Windows Installer (`v2.3.0`):** [UnifiedTerminalCommander-Setup-2.2.0.exe](https://github.com/BMajnu/UnifiedTerminalCommander-Releases/releases/latest/download/UnifiedTerminalCommander-Setup-2.2.0.exe)
 
 ### 2. ✍️ Penflow (Penflow AI Word & WordCraft Studio)
 **AI-Powered Document, Bengali/English Typesetting & Question-Paper Studio** — High-performance native desktop & web document studio powered by **Rust**, designed for fast Bengali & English writing, automated exam/question-paper layout, AI-assisted formatting, and seamless Word/PDF publishing.
